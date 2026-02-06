@@ -1,0 +1,12 @@
+version: '3.8'
+
+services:
+  helloworld:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "80:80"
+    environment:
+      - TZ=UTC
+    container_name: helloworld-app
